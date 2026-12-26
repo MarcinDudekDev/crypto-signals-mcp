@@ -1,5 +1,7 @@
 # CryptoSignals MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-marcindudekdev-crypto-signals-mcp-4f9979e6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-marcindudekdev-crypto-signals-mcp-4f9979e6)
+
 <!-- mcp-name: io.github.MarcinDudekDev/crypto-signals-mcp -->
 
 MCP server for real-time crypto volume anomaly detection across 50+ tokens. Detects unusual trading activity, whale movements, and pump signals.
